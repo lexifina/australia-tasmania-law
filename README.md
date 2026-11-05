@@ -108,3 +108,11 @@ Sourced from the Tasmanian Legislation website at 2026-10-30. For the latest inf
 legislation please go to www.legislation.tas.gov.au. Copyright State of Tasmania; licensed under CC BY 4.0
 (see [LICENSE](LICENSE) and [SOURCES.md](SOURCES.md)). The files are based on that material: reformatted into one
 file per provision, with history notes removed. This record is not an official version.
+
+## Current textual record: 5 November 2026
+
+The current principal listing contains 609 Acts and 1,365 statutory rules. The record now includes the Residential Building Work Contracts and Dispute Resolution Regulations 2026 from 2 November 2026, and the predecessor regulations' confirmed repeal on that day. Corrections add the fuel-reporting and driver-licensing versions from 4 November 2026, credited respectively to S.R. No. 88 and S.R. No. 87 of 2026. Their earlier versions remain unchanged.
+
+Current textual files for every listed instrument were checked against official dated XML, with the version dates confirmed by the 5 November listing. Normative image assets remain incomplete. The future projection based on this main is `future-764`; the earlier published `future` branch and its tags are preserved.
+
+Based on material from the Tasmanian Legislation website at 5 November 2026. For the latest information on Tasmanian Government legislation please go to www.legislation.tas.gov.au. Copyright State of Tasmania; licensed under CC BY 4.0.

@@ -1,0 +1,9 @@
+{
+  "code": "AU-TAS",
+  "name": "Tasmania",
+  "level": "state",
+  "parent": "AU",
+  "language": "en",
+  "source": "https://www.legislation.tas.gov.au",
+  "build": "current textual snapshot verified; normative image assets deferred"
+}

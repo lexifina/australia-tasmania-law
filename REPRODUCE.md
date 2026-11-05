@@ -29,3 +29,7 @@ python -X utf8 check_repo.py --today 2026-10-29               # byte + independe
 The commit stream is written with `git fast-import` from sorted inputs; author and committer dates are the in-force
 day at noon in Hobart; the documentation commit is dated the data's retrieval day (2026-10-30). Two builds from
 the same retrieved files give the same `main` hash.
+
+## Current textual verification and corrections
+
+Current source dates are confirmed by the official 5 November 2026 listing. All listed current text is compared with the official dated XML by the unchanged renderer and an independent regex word tokenizer. The corrections preserve earlier versions and use source-supplied amendment credits. The 2016 predecessor repeal is dated by the official version list. The future projection on `future-764` preserves the content, authors, dates and messages of the remaining earlier future events, and adds the 2026 replacement's source-confirmed future repeal. Existing published tags retain their original objects.

@@ -15,16 +15,16 @@
     "statutory_rules": {
       "folders": "subordinate/<slug>/",
       "count": 1365,
-      "versions": 1816,
+      "versions": 1819,
       "tags": "subordinate/<slug>/<day>, subordinate/act/<year>-<no>, subordinate/sr/<year>-<no>"
     }
   },
   "history_from": "1991-10-23",
-  "record_to": "2026-10-19",
-  "record_note": "Every in-force Tasmanian principal Act (609 of 609 built) and every in-force principal statutory rule (1365 of 1365 built, under subordinate/), from the point-in-time database's first day for Acts (1994-03-15; statutory rules from their first versions, the earliest 1991-10-23) to the last version in force on or before 2026-10-29, from Tasmanian Legislation; data retrieved 2026-10-30. Not built: 0 Acts, 0 statutory rules (NOT-BUILT.md).",
+  "record_to": "2026-11-05",
+  "record_note": "609 principal Acts and 1,365 principal statutory rules listed in force on 2026-11-05. Current textual files compared against official dated XML; version dates confirmed by the official listing. Three rule versions added and the confirmed 2016 predecessor repeal applied. Normative image assets remain incomplete.",
   "in_force_trailer": "In-force",
-  "built": "2026-10-29",
-  "checked_on": "2026-10-29",
+  "built": "2026-11-05",
+  "checked_on": "2026-11-05",
   "history": "in-force",
   "dates": {
     "commit": "in-force",
@@ -49,5 +49,41 @@
     "file": "((?:subordinate/)?[a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
     "cites": "(section|s\\.?) ?{n}([^0-9A-Za-z]|$)"
   },
-  "verification": "Every point-in-time version is checked against the source XML on its first day: files equal the rendering byte for byte, and an independent word check (a separate regex reader of the raw XML) requires the letters and digits of every line of every file to tile the source text exactly, in order (history notes, omitted provisions and spent amending text excepted, as on the site). The same for every version of every statutory rule, where the dates and end-matter lines the site prints from empty date, PRINTED and GAZETTEDATE elements are expected too. The Acts' commits, contents and tags are checked to be exactly those of the Acts-only build."
+  "verification": "Every listed current textual version compared byte for byte and by the independent raw-XML word tokenizer against official source XML. Historical verification retained; the affected instruments also pass the complete existing repository checker.",
+  "future_branch": "future-764",
+  "image_completeness": "Normative source graphics remain deferred and are not certified as complete.",
+  "updates": [
+    {
+      "id": "sr-2026-085",
+      "act_path": "subordinate/residential-building-work-contracts-and-dispute-resolution-regulations-2026",
+      "in_force": "2026-11-02",
+      "first_law": null,
+      "kind": "baseline",
+      "text_source": "https://www.legislation.tas.gov.au/view/whole/xml/inforce/2026-11-02/sr-2026-085"
+    },
+    {
+      "id": "sr-2020-053",
+      "act_path": "subordinate/australian-consumer-law-tasmania-code-of-practice-for-fuel-price-reporting-regulations-2020",
+      "in_force": "2026-11-04",
+      "first_law": null,
+      "kind": "correction",
+      "text_source": "https://www.legislation.tas.gov.au/view/whole/xml/inforce/2026-11-04/sr-2020-053"
+    },
+    {
+      "id": "sr-2021-026",
+      "act_path": "subordinate/vehicle-and-traffic-driver-licensing-and-vehicle-registration-regulations-2021",
+      "in_force": "2026-11-04",
+      "first_law": null,
+      "kind": "correction",
+      "text_source": "https://www.legislation.tas.gov.au/view/whole/xml/inforce/2026-11-04/sr-2021-026"
+    },
+    {
+      "id": "sr-2016-089",
+      "act_path": "subordinate/residential-building-work-contracts-and-dispute-resolution-regulations-2016",
+      "in_force": "2026-11-02",
+      "first_law": null,
+      "kind": "correction",
+      "text_source": "https://www.legislation.tas.gov.au/view/whole/xml/inforce/2026-11-02/sr-2016-089"
+    }
+  ]
 }
