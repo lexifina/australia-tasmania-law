@@ -1,5 +1,7 @@
 # Tasmania law, change by change
 
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of Tasmania, Australia, which global-law reads at `australia/tasmania/acts/`.
+
 Every Tasmanian principal Act in force on 2026-10-29 (609 of 609 built), and every principal
 statutory rule in force that day (1365 of 1365 built, in [`subordinate/`](subordinate)), as a git
 repository, version by version from 1994-03-15. Each change is
