@@ -1,5 +1,6 @@
 # How this repository was made
 
+An AI model, run as a an AI model agent.
 It reads the files retrieved from Tasmanian Legislation on 2026-10-30 (see [SOURCES.md](SOURCES.md)); how they were
 retrieved is not part of this record.
 
