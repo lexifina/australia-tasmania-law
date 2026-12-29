@@ -46,7 +46,7 @@
   },
   "tool": "tools/in_force_on.py",
   "citation": {
-    "file": "((?:subordinate/)?[a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
+    "file": "(?:.+/)?((?:subordinate/)?[a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
     "cites": "(section|s\\.?) ?{n}([^0-9A-Za-z]|$)"
   },
   "verification": "Every listed current textual version compared byte for byte and by the independent raw-XML word tokenizer against official source XML. Historical verification retained; the affected instruments also pass the complete existing repository checker.",

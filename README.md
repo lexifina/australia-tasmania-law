@@ -16,10 +16,10 @@ is Tasmanian Legislation's point-in-time consolidation of each Act and statutory
 | What did section 24 of the Acts Interpretation Act 1931 say on 1 January 2005? | `python tools/in_force_on.py 2005-01-01 acts-interpretation-act-1931 24` |
 | The whole Act as it stood on 1 January 2005 | `python tools/in_force_on.py 2005-01-01 acts-interpretation-act-1931` |
 | The commit that holds that day's text, and why it was made | `python tools/in_force_on.py 2005-01-01 acts-interpretation-act-1931 --commit` |
-| Which Act wrote each line of a section? | `git blame acts-interpretation-act-1931/s-024.md` |
-| Every change to a section, with the Act and the day | `git log --follow acts-interpretation-act-1931/s-024.md` |
+| Which Act wrote each line of a section? | `git blame act/1931/acts-interpretation/s-024.md` |
+| Every change to a section, with the Act and the day | `git log --follow act/1931/acts-interpretation/s-024.md` |
 | Everything one amending Act changed | `git show --stat act/2001-82` |
-| The text of one point-in-time version | `git show acts-interpretation-act-1931/2022-10-24:acts-interpretation-act-1931/s-004.md` |
+| The text of one point-in-time version | `git show act/1931/acts-interpretation/2022-10-24:acts-interpretation-act-1931/s-004.md` |
 | What changed between two versions | `git diff --stat acts-interpretation-act-1931/2001-12-01 acts-interpretation-act-1931/2022-10-24` |
 | Changes no single Act explains | `git log --grep="^Kind: "` |
 | Every change with its Act and day | [`changes.csv`](changes.csv) |
